@@ -33,6 +33,7 @@ Sources: local AgentCore docs recall over the AWS Developer Guide, especially:
 
 ## Resource index
 
+- [Featured knowledge skill: AWS Bedrock AgentCore Skill](repositories.md#featured-knowledge-skill-aws-bedrock-agentcore-skill)
 - [GitHub repositories](repositories.md)
 - [AWS blog posts](aws-blogs.md)
 - [YouTube / re:Invent videos](youtube.md)
