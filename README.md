@@ -6,6 +6,8 @@ A curated, course-oriented index of **Amazon Bedrock AgentCore** resources: AWS 
 
 ## What is Amazon Bedrock AgentCore?
 
+> **Freshness note:** the initial index was generated from a 2026-06-14 course corpus. Later AgentCore release-note updates are tracked explicitly in [AWS documentation map](aws-docs.md#june-2026-ga-and-feature-updates) and later blog ingests are appended to [AWS blog posts](aws-blogs.md).
+
 Amazon Bedrock AgentCore is AWS infrastructure for taking AI agents from prototypes to production. The AWS docs describe it as a way to build autonomous agents that reason, use tools, and maintain context for use cases such as customer support, workflow automation, data analysis, and coding assistance. Agents can run serverlessly with isolated sessions, persistent memory, and built-in observability.
 
 AgentCore is not a single agent framework. It is a set of managed production building blocks around agent applications:

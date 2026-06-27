@@ -4,12 +4,26 @@ Source: local AgentCore Developer Guide mirror at `/mnt/share/courses/aws-agentc
 
 The full mirror contains 442 pages scraped on 2026-06-09. Key sections from `INDEX.md`:
 
+## June 2026 GA and feature updates
+
+Source: live AWS release notes, <https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/release-notes.html>. These items post-date the initial 2026-06-14 course index and should be treated as the current status until the local mirror is regenerated.
+
+- **Runtime quota increases:** active session workloads increased to 5,000 per account in `us-east-1` and `us-west-2`, and 2,500 in other supported Regions; `InvokeAgentRuntime` increased to 200 TPS per agent/account; container deployment new-session creation increased to 400 TPM per endpoint.
+- **Web Search Tool is GA:** managed web grounding via an AgentCore Gateway built-in connector target using MCP.
+- **AgentCore Policy supports Bedrock Guardrails:** gateway-layer guardrail checks for tool/action traffic and target inputs.
+- **AgentCore Harness is GA:** managed harness in all supported AgentCore Regions, with `CreateHarness` / `InvokeHarness`, built-in memory by default, broader model-provider support via LiteLLM and Bedrock Mantle, AWS-curated skills catalog, evaluations and optimization, unified observability, versioning/endpoints, and export to Strands code.
+- **Recommendations, Batch Evaluations, and A/B Testing are GA:** production trace and evaluation driven optimization loop for prompts/tool descriptions, offline regression testing, and live traffic comparison.
+- **Managed Knowledge Base is GA:** managed RAG pipeline through Gateway with native connectors, automatic syncing, managed vector storage, hybrid search, ranking, and advanced retrieval orchestration.
+- **Failure Insights is Public Preview:** analyzes production traces for recurring behavioral failure patterns and root causes.
+- **Gateway updates:** AgentCore Runtime targets are GA; HTTP passthrough targets and inference targets are available; runtimes can enforce that inbound traffic originates from Gateway.
+- **Compliance and identity updates:** AgentCore is SOC 1/2/3 compliant; Identity can reference existing AWS Secrets Manager secrets in credential providers.
+
 ## Overview & Getting Started (4 pages)
 - [Get Started with Amazon Bedrock AgentCore – Quickstart CLI](./overview/agentcore-get-started-cli.md) - <https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/agentcore-get-started-cli.html>
 - [Supported AWS Regions - Amazon Bedrock AgentCore](./overview/agentcore-regions.md) - <https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/agentcore-regions.html>
 - [Understand the available interfaces for using Amazon Bedrock AgentCore](./overview/develop-agents.md) - <https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/develop-agents.html>
 - [Overview — Amazon Bedrock AgentCore](./overview/what-is-bedrock-agentcore.md) - <https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/what-is-bedrock-agentcore.html>
-## AgentCore Harness (Preview) (8 pages)
+## AgentCore Harness (GA; local mirror label may still say Preview) (8 pages)
 ## AgentCore Runtime (45 pages)
 - [AgentCore Runtime versioning and endpoints](./runtime/agent-runtime-versioning.md) - <https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/agent-runtime-versioning.html>
 - [Host agent or tools with Amazon Bedrock AgentCore Runtime](./runtime/agents-tools-runtime.md) - <https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/agents-tools-runtime.html>

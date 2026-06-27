@@ -1,8 +1,8 @@
 # AWS blog posts about Amazon Bedrock AgentCore
 
-Generated from `/mnt/share/courses/aws-agentcore/research/aws-agentcore-blogs/catalog.md` on 2026-06-14T08:03:12.352696Z.
+Generated from `/mnt/share/courses/aws-agentcore/research/aws-agentcore-blogs/catalog.md` on 2026-06-14T08:03:12.352696Z, with manual additions from later ingests noted in the table.
 
-Total posts indexed: **124**.
+Total posts indexed: **125**.
 
 | Date | Kind | Title | AWS URL | Local course source |
 |---|---|---|---|---|
@@ -130,3 +130,4 @@ Total posts indexed: **124**.
 | 2026-06-09 | article | Hands-free first notice of loss: Using Strands Agents and Amazon Bedrock AgentCore Browser Tool for intelligent claims intake | https://aws.amazon.com/blogs/machine-learning/hands-free-first-notice-of-loss-using-strands-agents-and-amazon-bedrock-agentcore-browser-tool-for-intelligent-claims-intake/ | `posts/2026-06-09--hands-free-first-notice-of-loss-using-strands-agents-and-amazon-bedrock-agentcore-browser-tool-for-intelligent-claims-intake/article.md` |
 | 2026-06-10 | article | Build an AI-Powered Equipment Repair Assistant Using Amazon Bedrock AgentCore | https://aws.amazon.com/blogs/machine-learning/build-an-ai-powered-equipment-repair-assistant-using-amazon-bedrock-agentcore/ | `posts/2026-06-10--build-an-ai-powered-equipment-repair-assistant-using-amazon-bedrock-agentcore/article.md` |
 | 2026-06-11 | article | Building AI shopping agent using Amazon Bedrock AgentCore Runtime and Amazon OpenSearch Service | https://aws.amazon.com/blogs/big-data/building-ai-shopping-agent-using-amazon-bedrock-agentcore-runtime-and-amazon-opensearch-service/ | `posts/2026-06-11--building-ai-shopping-agent-using-amazon-bedrock-agentcore-runtime-and-amazon-opensearch-service/article.md` |
+| 2026-06-26 | article | Building a Stateful IT Service Desk Agent with LangGraph on Amazon EKS | https://aws.amazon.com/blogs/opensource/building-a-stateful-it-service-desk-agent-with-langgraph-on-amazon-eks/ | `posts/2026-06-26--building-a-stateful-it-service-desk-agent-with-langgraph-on-amazon-eks/article.md` |
