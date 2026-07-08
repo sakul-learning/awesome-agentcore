@@ -4,6 +4,44 @@ Generated from course corpus on 2026-06-14T08:03:12.352586Z.
 
 These are proposed clone targets under `/data/agentcore-course-repos/repos/` for local course preparation.
 
+## Featured knowledge skill: AWS Bedrock AgentCore Skill
+
+- **Repository:** [ferdinandobons/AWSBedrockAgentCoreSkill](https://github.com/ferdinandobons/AWSBedrockAgentCoreSkill)
+- **Type:** Claude Code plugin and reusable agent skill / Distilled Knowledge Skill (DKS)
+- **Local target:** `/data/agentcore-course-repos/repos/ferdinandobons__AWSBedrockAgentCoreSkill`
+- **Course relation:** Useful as a consolidated, source-cited reference layer for course authoring, lab design, and agent-assisted implementation. It complements the official AWS docs, samples, SDKs, and CLI repositories by routing a coding agent to the right AgentCore, Bedrock, and Strands guidance for a given architecture.
+- **Status / caveat:** Independent community resource, not an official AWS distribution. Treat maturity labels, version-specific facts, model IDs, quotas, and prices as time-sensitive and re-verify through the cited AWS sources before production use.
+
+### What it provides
+
+The repository packages a single Claude Code plugin marketplace entry plus a skill at `skills/aws-bedrock-agentcore-skill/`. The skill is intentionally structured as a routing layer plus a deep reference library rather than a one-size-fits-all template:
+
+- **Decision-tree router (`SKILL.md`)** that maps user goals to the right architecture and reference files. It covers simple chat, tool-using agents, RAG, multi-agent systems, serverless production deployment, memory, Gateway/Identity, guardrails, observability, testing/rollout, batch/cost-routing, and production security/IAM/cost checks.
+- **20 source-cited reference files** covering:
+  - Strands Agents SDK usage and production patterns;
+  - Amazon Bedrock Converse API, Knowledge Bases/RAG, Guardrails, prompt caching, inference profiles, batch inference, Intelligent Prompt Router, and custom/provisioned models;
+  - Amazon Bedrock AgentCore Runtime, Memory, Gateway, Identity, Browser, Code Interpreter, Observability, Evaluations, and Policy-related guidance;
+  - multi-agent patterns such as Graph, Swarm, Workflow, Agents-as-Tools, and A2A;
+  - framework hosting on AgentCore for Strands, LangGraph, CrewAI, LlamaIndex, Google ADK, and related agent frameworks;
+  - deployment and IaC guidance across Terraform-first workflows, CDK, Lambda, Fargate/ECS, and EKS;
+  - security, IAM, KMS, VPC PrivateLink, quotas, token burndown, and cost controls.
+- **14 supporting assets** including a service-selection matrix, model-selection guide, deployment checklist, starter snippets, and ready-to-adapt IAM policies.
+- **Central source index** at `references/sources.md`, mapping topics back to official AWS, Strands, Terraform registry, PyPI/npm, and official GitHub sources. The current release advertises 369 unique official sources and hundreds of inline citations.
+- **Copy-paste starter snippets** for common patterns such as minimal Strands + Bedrock, Strands with tools, Bedrock Converse tool loops, AgentCore app entrypoints, and multi-agent graphs.
+- **Evaluation prompts** in `evals/evals.json` for testing whether an agent using the skill can route realistic AgentCore build requests to the right guidance.
+- **Maintenance guidance** in `CLAUDE.md`, including refresh rules for a fast-moving service surface: re-check maturity labels and version-specific facts after roughly 3–6 months, avoid hard-coding volatile prices/quotas/model IDs, regenerate the source index after source changes, and run plugin validation before release.
+
+### Why it is useful for this awesome list
+
+Most repositories in this index are SDKs, CLIs, samples, or service integrations. This one is different: it is a curated operating manual for agent-building agents. It can help course builders and learners answer questions such as:
+
+- Which AgentCore component should I use for this scenario: Runtime, Gateway, Identity, Memory, Browser, Code Interpreter, Observability, Evaluations, or Policy?
+- When should I choose a code-first Strands + AgentCore design versus managed Bedrock Agents, Bedrock Flows, or another framework hosted on AgentCore Runtime?
+- Which reference files should an AI coding assistant load before writing IAM, Terraform, Strands tools, RAG code, multi-agent orchestration, or deployment scaffolding?
+- What common Bedrock/AgentCore mistakes should be avoided, such as using legacy `InvokeModel` instead of Converse, skipping explicit regions, over-sizing `max_tokens`, ignoring ARM64 Runtime requirements, or treating preview features as production defaults?
+
+## Repository index
+
 | # | Repository | Local target | Course relation | Description |
 |---:|---|---|---|---|
 | 1 | [awslabs/agentcore-samples](https://github.com/awslabs/agentcore-samples) | `/data/agentcore-course-repos/repos/awslabs__agentcore-samples` | Blogs/docs: AI agents in enterprises: Best practices with Amazon Bedrock AgentCore; Accelerating genomics variant interpretation with AWS HealthOmics and Amazon Bedrock AgentCore; Amazon Bedrock AgentCore Memory: Building context-aware agents; Amazon Bedrock AgentCore Observability with Langfuse; Apply fine-grained access control with Bedrock AgentCore Gateway interceptors; YouTube: AIM2204 (intro / sample repo callout), AIM331 (Memory), AIM3313 (Gateway/tools); Aliases/redirects found: awslabs/amazon-bedrock-agentcore-samples | Amazon Bedrock Agentcore accelerates AI agents into production with the scale, reliability, and security, critical to real-world deployment. |
@@ -67,3 +105,4 @@ These are proposed clone targets under `/data/agentcore-course-repos/repos/` for
 | 59 | [temporal-community/amazon-bedrock-temporal-samples](https://github.com/temporal-community/amazon-bedrock-temporal-samples) | `/data/agentcore-course-repos/repos/temporal-community__amazon-bedrock-temporal-samples` | Blogs/docs: Orchestrating Intelligent Agents at Scale: How AgentCore and Temporal Create Robust AI Systems; YouTube: AIM2204 (intro / sample repo callout) | Samples that use Temporal alongside various Amazon Bedrock techs |
 | 60 | [traceloop/openllmetry](https://github.com/traceloop/openllmetry) | `/data/agentcore-course-repos/repos/traceloop__openllmetry` | Blogs/docs: Add Observability to Amazon Bedrock AgentCore Resources; YouTube: No direct transcript callout found; related via blog/docs corpus | Open-source observability for your GenAI or LLM application, based on OpenTelemetry |
 | 61 | [wandb/weave](https://github.com/wandb/weave) | `/data/agentcore-course-repos/repos/wandb__weave` | Blogs/docs: Accelerate Enterprise AI Development using Weights & Biases and Amazon Bedrock AgentCore; YouTube: No direct transcript callout found; related via blog/docs corpus | Weave is a toolkit for developing AI-powered applications, built by Weights & Biases. |
+| 62 | [ferdinandobons/AWSBedrockAgentCoreSkill](https://github.com/ferdinandobons/AWSBedrockAgentCoreSkill) | `/data/agentcore-course-repos/repos/ferdinandobons__AWSBedrockAgentCoreSkill` | Community Distilled Knowledge Skill for AgentCore course authoring and coding-agent guidance; see the featured section above for the detailed breakdown. | Claude Code plugin and agent skill: a source-cited routing layer plus reference library for building production AI agents on AWS with Strands Agents, Amazon Bedrock, Bedrock AgentCore, Terraform, IAM, observability, and rollout guidance. |
